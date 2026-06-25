@@ -1,0 +1,27 @@
+.technology {
+  background: #e8f4ff;
+  padding: 40px;
+}
+
+.advantages {
+  background: #f9f9f9;
+  padding: 40px;
+}
+
+.advantages ul {
+  line-height: 2;
+}
+.content {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.content img {
+  width: 350px;
+  border-radius: 12px;
+}
+
+.content div {
+  flex: 1;
+}
